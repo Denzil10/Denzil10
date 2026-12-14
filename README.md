@@ -12,7 +12,7 @@ I build AI agents that run unattended, and the checks that catch them when they 
 
 Writing:
 - [A VR-style climbing game that needs only your webcam. Should I make more?](https://denzil10.github.io/blog/webcam-games-no-headset/)
-- [My phone is my Mac's trackpad, gamepad and remote, with gamepad presses landing in about 10 ms. Should I open-source it?](https://denzil10.github.io/blog/phone-runs-my-mac/)
+- [My phone is my Mac's trackpad, gamepad and remote: a gamepad press reaches the browser game in about 6 ms. Should I open-source it?](https://denzil10.github.io/blog/phone-runs-my-mac/)
 - [An AI companion robot from a security camera, an old phone and two wheels. Should I build it?](https://denzil10.github.io/blog/old-phone-security-camera-robot/)
 - [Most AI repos merge under a quarter of drive-by PRs. Check the number before you send one.](https://denzil10.github.io/blog/drive-by-pr-merge-odds/)
 - [My LLM judge did the arithmetic, found the wrong number, and passed it anyway](https://denzil10.github.io/blog/the-judge-did-the-math/)
