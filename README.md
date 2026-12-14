@@ -7,10 +7,13 @@ I build AI agents that run unattended, and the checks that catch them when they 
 - [Agent fleet, built in public](https://denzil10.github.io/agent-fleet/): live numbers from an unattended agent fleet, its decision log and real examples.
 - [FabBench](https://github.com/Denzil10/fabbench): a benchmark of my own agents claiming success they did not have: 34 real claims with their evidence, five judge prompts and the model runs behind its results table.
 - [dev-tribe](https://github.com/Denzil10/dev-tribe): a GitHub onboarding program where newcomers learn open source by shipping real pull requests.
-- [Tools](https://denzil10.github.io/lab/): free tools I build in public, like [Snack Bouncer](https://denzil10.github.io/lab/snack-bouncer/), an Android app that blocks the pay button while junk food sits in the cart. [Tell me what to build next](https://denzil10.github.io/lab/#next).
+- [Tools](https://denzil10.github.io/lab/): things I build in public, like [Skyshove](https://denzil10.github.io/lab/skyshove/), a climbing game whose only controller is your webcam, [Deck](https://denzil10.github.io/lab/deck/), my phone as the Mac's trackpad, gamepad and remote, and [Roam](https://denzil10.github.io/lab/roam/), a home-robot design I may build next. [Tell me what to build next](https://denzil10.github.io/lab/#next).
 - [agent-setup](https://github.com/Denzil10/agent-setup): the skills, browser tool and guard hook that keep my Claude Code and Codex agents in line while unattended, each with the incident behind it.
 
 Writing:
+- [A VR-style climbing game that needs only your webcam. Should I make more?](https://denzil10.github.io/blog/webcam-games-no-headset/)
+- [My phone is my Mac's trackpad, gamepad and remote, with gamepad presses landing in about 10 ms. Should I open-source it?](https://denzil10.github.io/blog/phone-runs-my-mac/)
+- [An AI companion robot from a security camera, an old phone and two wheels. Should I build it?](https://denzil10.github.io/blog/old-phone-security-camera-robot/)
 - [Most AI repos merge under a quarter of drive-by PRs. Check the number before you send one.](https://denzil10.github.io/blog/drive-by-pr-merge-odds/)
 - [My LLM judge did the arithmetic, found the wrong number, and passed it anyway](https://denzil10.github.io/blog/the-judge-did-the-math/)
 - [My LLM judges passed a false 'verified live' 11 times in 12. My prompt fixes moved the miss.](https://denzil10.github.io/blog/each-fix-moved-the-miss/)
