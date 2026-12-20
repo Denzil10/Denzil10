@@ -11,6 +11,7 @@ I build AI agents that run unattended, and the checks that catch them when they 
 - [agent-setup](https://github.com/Denzil10/agent-setup): the skills, browser tool and guard hook that keep my Claude Code and Codex agents in line while unattended, each with the incident behind it.
 
 Writing:
+- [A Claude Code deny rule blocked cat vault.txt and let cat ./vau*.txt through. I tried 13 ways to read a denied file.](https://denzil10.github.io/blog/claude-code-deny-rule-glob/)
 - [A VR-style climbing game that needs only your webcam. Should I make more?](https://denzil10.github.io/blog/webcam-games-no-headset/)
 - [My phone is my Mac's trackpad, gamepad and remote: a gamepad press reaches the browser game in about 6 ms. Should I open-source it?](https://denzil10.github.io/blog/phone-runs-my-mac/)
 - [An AI companion robot from a security camera, an old phone and two wheels. Should I build it?](https://denzil10.github.io/blog/old-phone-security-camera-robot/)
